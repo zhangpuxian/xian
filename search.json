@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "我的Quarto个人主页",
+    "section": "",
+    "text": "这是基于Quarto创建的个人网站，发布于GitHub Pages，为课程「数据驱动的可重复性研究」课后作业。\n\n\n\n学号：2025303120023\n姓名：张普贤\n专业：资源与环境\n研究方向：微塑料污染研究\n\n\n\n\n\n编程语言：R、Python\n工具：Quarto、Git/GitHub、Positron\n其他：数据可视化、文学化编程"
+  },
+  {
+    "objectID": "index.html#基本信息",
+    "href": "index.html#基本信息",
+    "title": "我的Quarto个人主页",
+    "section": "",
+    "text": "学号：2025303120023\n姓名：张普贤\n专业：资源与环境\n研究方向：微塑料污染研究"
+  },
+  {
+    "objectID": "index.html#核心技能",
+    "href": "index.html#核心技能",
+    "title": "我的Quarto个人主页",
+    "section": "",
+    "text": "编程语言：R、Python\n工具：Quarto、Git/GitHub、Positron\n其他：数据可视化、文学化编程"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "关于我",
+    "section": "",
+    "text": "院校：华中农业大学资源与环境学院\n年级：25级\n个人GitHub：https://github.com/zhangpuxian\n邮箱:2022159474@qq.com"
+  },
+  {
+    "objectID": "about.html#个人背景",
+    "href": "about.html#个人背景",
+    "title": "关于我",
+    "section": "",
+    "text": "院校：华中农业大学资源与环境学院\n年级：25级\n个人GitHub：https://github.com/zhangpuxian\n邮箱:2022159474@qq.com"
+  }
+]
